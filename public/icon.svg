@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="116" fill="#0E1418"/>
+  <rect x="18" y="18" width="476" height="476" rx="100" stroke="#1E3338" stroke-width="2"/>
+  <circle cx="256" cy="256" r="158" stroke="#14B8A6" stroke-opacity="0.26" stroke-width="18"/>
+  <circle cx="256" cy="256" r="108" stroke="#E0B16E" stroke-opacity="0.45" stroke-width="16"/>
+  <circle cx="256" cy="256" r="56" fill="url(#sadaGrad)"/>
+  <defs>
+    <radialGradient id="sadaGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(236 232) rotate(48) scale(110)">
+      <stop stop-color="#38D3BF"/>
+      <stop offset="0.65" stop-color="#0F9F91"/>
+      <stop offset="1" stop-color="#0A5E58"/>
+    </radialGradient>
+  </defs>
+</svg>

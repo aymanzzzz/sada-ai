@@ -1,0 +1,20 @@
+{
+  "name": "صدى — الذكاء الاصطناعي العربي",
+  "short_name": "صدى",
+  "description": "محادثات عربية متعددة اللهجات، شخصيات مخصصة بالصوت الأنثوي، وإنشاء وتعديل الصور والفيديو",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0B0E11",
+  "theme_color": "#0B0E11",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
